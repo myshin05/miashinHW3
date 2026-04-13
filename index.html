@@ -19,9 +19,9 @@
   <p>Hi, I decided to try and recreate the sound of the ocean and rain falling(but it sounds more like a sprinkler). 
     Basically, the sound is built from a single source of white noise which is then sent to different paths/filters make a more layered sound.
     On one path, the white noise passes through a lowpass filter to sound like the ocean against the sand. Bc the LPF removes the high frequencies and only keeps the low frequencies, it make it Sound
-    more deep and smooth. An LFO was also connected to the gain, letting the volume rise and fall gradually like the ocean tide. The same white noise was also sent to a high pass filter which removes the low
+    more deep and smooth. An LFO was also connected to the gain, letting the volume rise and fall gradually like the ocean tide. The same white noise was also(initially) sent to a high pass filter which removed the low
     frequencies and keeping only the higher pitched and sharper sounding frequencies, which made it sound kinda hissy and like chhk chh-y. Another, faster oscillator modulates this gain, making it Sound
-    more random-ish but it kinda failed and sounded more like a sprinkler. To try and fix this issue, I lower the rain LFO frequency value by a lot to make the rain sound more ambient and uniform and less 
+    more random-ish but it kinda failed and sounded more like a sprinkler. To try and fix this issue, I lowered the rain LFO frequency value by a lot to make the rain sound more ambient and uniform and less 
     like the rhythmic that I had for the ocean. The modulation was too fast and there was a clear pulsing sound that was happening. After lowering the LFO frequency, I felt that it was a less rhythic which was an improvement, 
     but I also started to hear issues with how bright and sharp the rain sounded
     because of the highpass filter I was using. I had first thought that using a highpass filter would be a good fit for the rain plops but it sounded too pitchy to be a uniform rain sound. 
